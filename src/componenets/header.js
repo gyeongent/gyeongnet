@@ -39,9 +39,9 @@ function Header() {
       bgColor: "#271E37",
       textColor: "#fff",
       links: [
-        { label: "Email", ariaLabel: "Email us" },
-        { label: "Twitter", ariaLabel: "Twitter" },
-        { label: "LinkedIn", ariaLabel: "LinkedIn" },
+        { label: "Email", ariaLabel: "Email us", href: "mailto:business@gyeong.net" },
+        { label: "Instagram", ariaLabel: "Instagram", href: "https://instagram.com/gyeong_studio" },
+        { label: "LinkedIn", ariaLabel: "LinkedIn", href: "https://linkedin.com/in/leegyeongmin" },
       ],
     },
   ];
